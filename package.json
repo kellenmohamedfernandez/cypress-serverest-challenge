@@ -1,0 +1,25 @@
+{
+  "name": "cypress-serverest-challenge",
+  "version": "1.0.0",
+  "description": "Desafio de Automação de Testes E2E e API utilizando Cypress e JavaScript para a plataforma ServeRest.",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "cypress:run:front": "cypress run --spec 'cypress/e2e/frontend/*.cy.js'",
+    "cypress:run:api": "cypress run --spec 'cypress/e2e/api/*.cy.js'"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "e2e",
+    "api",
+    "testing",
+    "serverest"
+  ],
+  "author": "Seu Nome",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.13.0"
+  }
+}
